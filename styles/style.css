@@ -156,6 +156,67 @@
   background-color: var(--accent-color, #ff0070);
 }
 
+.main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--section-gap, 50px);
+  padding-inline: var(--page-padding, 10px);
+  padding-block-start: var(--main-offset, 40px);
+  color: var(--text-color, #f1b2ce);
+}
+
+.content-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--card-gap, 20px);
+  align-items: start;
+}
+
+.content-section__content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--card-gap, 20px);
+  align-items: start;
+}
+
+.content-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--card-inner-gap, 10px);
+}
+
+.content-section__title,
+.content-section__subtitle,
+.content-card__title {
+  font-size: var(--font-size, 18px);
+  font-weight: var(--font-weight-bold, 700);
+}
+
+.content-section__title {
+  color: var(--section-title-color, #ff0070);
+}
+
+.content-card__title_weight_normal {
+  font-weight: var(--font-weight-normal, 400);
+}
+
+.content-link {
+  text-decoration: none;
+  text-shadow: 2px 2px 0 var(--accent-color, #ff0070);
+}
+
+.content-link:hover {
+  border-block-end: 1px solid currentColor;
+}
+
+.content-link:focus {
+  outline: none;
+}
+
+.content-link:focus-visible {
+  outline: 1px solid currentColor;
+}
+
 @media (width >= 768px) {
   .header__title {
     margin-inline-start: calc(-1 * var(--page-padding, 20px));
@@ -167,6 +228,14 @@
     justify-self: end;
     inline-size: 50%;
   }
+
+  .content-section {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
+
+  .content-section_type_factors .content-section__content {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (width >= 1024px) {
@@ -177,5 +246,18 @@
 
   .header__theme-menu-list {
     flex-direction: row;
+  }
+
+  .content-section {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .content-section_type_reasons .content-section__content,
+  .content-section_type_advice .content-section__content {
+    grid-column: 2 / -1;
+  }
+
+  .content-section_type_factors .content-section__content {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }

@@ -16,6 +16,8 @@
   --heading-shadow-color: #ff8dcb;
   --accent-color: #ff8dcb;
   --decoration-color: #353430;
+  --text-color: #353430;
+  --section-title-color: #353430;
 
   --background-image: url(../images/cover-image-light.png);
   --rec-display: none;
@@ -32,6 +34,8 @@
     --heading-shadow-color: #ff8dcb;
     --accent-color: #ff8dcb;
     --decoration-color: #353430;
+    --text-color: #353430;
+    --section-title-color: #353430;
 
     --background-image: url(../images/cover-image-light.png);
     --rec-display: none;
