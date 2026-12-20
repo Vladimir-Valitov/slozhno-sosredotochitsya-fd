@@ -17,8 +17,17 @@
   --menu-color: #ff0070;
   --heading-color: #db00ff;
   --heading-shadow-color: #ff0070;
+  --footer-shadow-color: #ff0070;
   --accent-color: #ff0070;
   --decoration-color: #ff0070;
+  --text-color: #f1b2ce;
+  --section-title-color: #ff0070;
+
+  --main-offset: 40px;
+  --section-gap: 50px;
+  --card-gap: 20px;
+  --card-inner-gap: 10px;
+  --gallery-gap: 10px;
 
   --background-image: url(../images/cover-image-dark.png);
   --rec-display: flex;
@@ -29,5 +38,8 @@
 @media (width >= 768px) {
   :root {
     --page-padding: 20px;
+    --main-offset: 60px;
+    --section-gap: 80px;
+    --gallery-gap: 20px;
   }
 }
