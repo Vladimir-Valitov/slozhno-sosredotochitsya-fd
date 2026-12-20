@@ -238,12 +238,13 @@
   inline-size: 100%;
   block-size: auto;
   object-fit: cover;
+  object-position: center;
 }
 
 .footer {
   position: relative;
   display: grid;
-  grid-template-columns:  minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   place-items: center;
   block-size: 100vh;
   min-block-size: 667px;
